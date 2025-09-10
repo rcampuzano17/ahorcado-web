@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego del Ahorcado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Juego del Ahorcado</h1>
+  
+  <!-- Configuración inicial -->
+  <div id="configuracion">
+    <h2>Administrador: Ingresa la frase secreta</h2>
+    <input type="password" id="fraseInput" placeholder="Escribe la frase" />
+    <button id="btnComenzar">Comenzar</button>
+  </div>
+  
+  <!-- Área de juego -->
+  <div id="juego">
+    <canvas id="ahorcado" width="200" height="250"></canvas>
+    <div id="frase"></div>
+    <div id="fallos">Errores: 0</div>
+    <div id="teclado"></div>
+    
+    <div id="adivinar">
+      <input type="text" id="intentoFrase" placeholder="¿Adivinas la frase completa?">
+      <button id="btnProbar">Probar</button>
+    </div>
+    
+    <div id="mensaje"></div>
+    <button id="reiniciar">🔄 Nueva partida</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
